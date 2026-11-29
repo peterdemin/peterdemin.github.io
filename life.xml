@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<feed xmlns="http://www.w3.org/2005/Atom"><id>https://peter.demin.dev/life.xml</id><title>Peter Demin</title><updated>2026-11-07T00:00:00Z</updated><link rel="self" href="https://peter.demin.dev/life.xml"/><link href="https://peter.demin.dev/life.html"/><author><name>Peter Demin</name></author><entry><id>Nov 07, 2026_0</id><title>Journal</title><published>2026-11-07T00:00:00Z</published><updated>2026-11-07T00:00:00Z</updated><link href="https://peter.demin.dev/life/nov-07-2026_0.html"/><content type="html"><![CDATA[<p>When creation is cheap and automated, what's the human's role?
+<feed xmlns="http://www.w3.org/2005/Atom"><id>https://peter.demin.dev/life.xml</id><title>Peter Demin</title><updated>2026-11-26T00:00:00Z</updated><link rel="self" href="https://peter.demin.dev/life.xml"/><link href="https://peter.demin.dev/life.html"/><author><name>Peter Demin</name></author><entry><id>Nov 26, 2026_0</id><title>Journal</title><published>2026-11-26T00:00:00Z</published><updated>2026-11-26T00:00:00Z</updated><link href="https://peter.demin.dev/life/nov-26-2026_0.html"/><content type="html"><![CDATA[<p>One more reason to watch “2001: Space Odyssey”:</p>
+<p>-- Hey Siri, open pod bay doors.</p>
+<p>-- I can't do this.</p>
+<p>That’s how you know Siri is good now.</p>
+]]></content></entry><entry><id>Nov 07, 2026_0</id><title>Journal</title><published>2026-11-07T00:00:00Z</published><updated>2026-11-07T00:00:00Z</updated><link href="https://peter.demin.dev/life/nov-07-2026_0.html"/><content type="html"><![CDATA[<p>When creation is cheap and automated, what's the human's role?
 It's deciding what to build and following through.
 We need passionate dreamers with good ideas.
 I wonder if/when universities start teaching sound approaches to dreaming.</p>
@@ -568,5 +572,4 @@ The lesson here, naturally, is that all these ideas are false, the hill has no t
 My next book is going to be &quot;Material World&quot; by Ed Conway, <a href="https://mertbulan.com/2025/10/05/my-2025-q3-highlights-favorite-books-and-movies/">refered by Mert Bulan</a>.
 And after that I'm thinking about &quot;We&quot; by Yevgeny Zamyatin, which was referenced at the end of the Cyberiad.</p>
 ]]></content></entry><entry><id>Oct 30, 2025_0</id><title>Journal</title><published>2025-10-30T00:00:00Z</published><updated>2025-10-30T00:00:00Z</updated><link href="https://peter.demin.dev/life/oct-30-2025_0.html"/><content type="html"><![CDATA[<p>something more amazing than $0.99 bananas? It’s $0.49 bananas, of course. Same day, no delivery fee. How are they doing it?</p>
-]]></content></entry><entry><id>Oct 23, 2025_1</id><title>Journal</title><published>2025-10-23T00:00:00Z</published><updated>2025-10-23T00:00:00Z</updated><link href="https://peter.demin.dev/life/oct-23-2025_1.html"/><content type="html"><![CDATA[<p><a href="https://github.com/allinurl/goaccess">allinurl/goaccess</a> - GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.</p>
 ]]></content></entry></feed>
