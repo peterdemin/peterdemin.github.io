@@ -59,6 +59,19 @@ class Point:
 
 
 @dataclass(slots=True)
+class Disk:
+    center: Point
+    radius: float
+
+    def intersection(self, p: Point) -> tuple[Point, Point] | None:
+        """Returns intersection point and expelling direction."""
+        d = p - self.center
+        if d.length() <= self.radius:
+            return p, d.normal()
+        return None
+
+
+@dataclass(slots=True)
 class Circle(Primitive):
     x: float
     y: float

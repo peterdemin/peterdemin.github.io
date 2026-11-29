@@ -3,19 +3,7 @@ import math
 from dataclasses import dataclass
 
 from .ball import Ball
-from .primitives import GameObject, Point, Rect
-
-
-@dataclass(slots=True)
-class Disk:
-    center: Point
-    radius: float
-
-    def intersection(self, p: Point) -> tuple[Point, Point] | None:
-        d = p - self.center
-        if d.length() <= self.radius:
-            return p, d.normal()
-        return None
+from .primitives import GameObject, Point, Rect, Disk
 
 
 @dataclass(slots=True)
@@ -25,6 +13,7 @@ class Side:
     n: Point
 
     def intersection(self, d: Disk) -> tuple[Point, Point] | None:
+        """Returns intersection point and expelling direction."""
         bounding_box = Rect.orient(self.a + self.n * d.radius, self.b)
         if bounding_box.within(d.center):
             distance = (d.center - self.a) * self.n
@@ -52,7 +41,7 @@ class StaticBox(GameObject):
         return self.correction(ball, True) != (0, 0)
 
     def bounce(self, ball: Ball) -> None:
-        disk = Disk(Point(ball.x, ball.y), ball.radius)
+        disk = ball.disk()
         contact = self.contact(disk, False)
         if contact is None:
             return
@@ -75,7 +64,7 @@ class StaticBox(GameObject):
             ball.vy -= friction.y
 
     def correction(self, ball: Ball, penetration: bool = True) -> tuple[float, float]:
-        disk = Disk(Point(ball.x, ball.y), ball.radius)
+        disk = ball.disk()
         contact = self.contact(disk, penetration)
         if contact is None:
             return 0, 0
