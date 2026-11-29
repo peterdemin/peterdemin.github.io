@@ -4,7 +4,7 @@ from dataclasses import dataclass, replace
 
 import pytest
 
-from .primitives import GameObject, Circle
+from .primitives import GameObject, Circle, Disk, Point
 
 
 @dataclass
@@ -31,6 +31,9 @@ class Ball(GameObject):
 
     def primitive(self) -> Circle:
         return Circle(self.x, self.y, self.radius, self.color)
+
+    def disk(self) -> Disk:
+        return Disk(Point(self.x, self.y), self.radius)
 
     def control(self, controls: BallControls) -> None:
         self.vx += self.control_impulse * controls.right
